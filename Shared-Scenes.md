@@ -4,6 +4,7 @@ I will use this wiki space to share scenes which people have created and want to
   - [Stopping All Animations](#stopping-all-animations)
 - [Sample Animations](#sample-animations)
   - [Breathing Red](#breathing-red)
+  - [Glint of Gold](#glint-of-gold)
 
 # Recommended Setup
 
