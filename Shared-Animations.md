@@ -1,4 +1,4 @@
-I will use this wiki space to share scenes which people have created and want to share.
+I will use this wiki space to share animations which people have created and want to share.
 
 - [Recommended Setup](#recommended-setup)
   - [Stopping All Animations](#stopping-all-animations)
@@ -8,7 +8,7 @@ I will use this wiki space to share scenes which people have created and want to
 
 # Recommended Setup
 
-One way you can set up your scenes is using scripts. This makes the scene reusable with multiple lights very easily. Here is a base script to get started with:
+One way you can set up your animations is using scripts. This makes the animation reusable with multiple lights very easily. Here is a base script to get started with:
 
 ```yaml
 alias: Start Your Animation
