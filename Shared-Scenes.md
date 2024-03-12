@@ -1,6 +1,7 @@
 I will use this wiki space to share scenes which people have created and want to share.
 
-__TOC__
+- [Recommended Setup](#recommended-setup)
+  - [Stopping All Animations](#stopping-all-animations)
 
 # Recommended Setup
 
@@ -33,7 +34,7 @@ fields:
 
 Now, you can call script.start_your_animation with fields `lights` and `identifier` to start that specific animation, on those lights, with that given name.
 
-# Stop All Animations
+## Stopping All Animations
 
 Here is a simple script for stopping all animations:
 
