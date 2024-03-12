@@ -4,6 +4,7 @@ I will use this wiki space to share animations which people have created and wan
   - [Stopping All Animations](#stopping-all-animations)
 - [Sample Animations](#sample-animations)
   - [Breathing Red](#breathing-red)
+  - [Candlelight](#candlelight)
   - [Glint of Gold](#glint-of-gold)
 
 # Recommended Setup
@@ -110,6 +111,53 @@ fields:
         domain: light
     name: Lights
     required: true
+```
+
+## Candlelight
+
+This is just a basic animation to cycle through some warm colors and feel a bit like you're reading by candlelight. The animation is too slow to give you that flickering effect that Hue has, though.
+
+```yaml
+alias: Start Candlelight
+sequence:
+  - service: animated_scenes.start_animation
+    data:
+      priority: 0
+      transition: 2
+      change_frequency: 3
+      ignore_off: true
+      restore: true
+      restore_power: true
+      change_sequence: false
+      animate_brightness: true
+      animate_color: true
+      colors:
+        - color_type: rgb_color
+          color:
+            - 255
+            - 79
+            - 0
+          brightness:
+            - 50
+            - 80
+          one_change_per_tick: false
+          nearby_colors: 2
+          weight: 10
+        - color_type: rgb_color
+          color:
+            - 255
+            - 169
+            - 0
+          brightness:
+            - 50
+            - 80
+          one_change_per_tick: false
+          nearby_colors: 1
+          weight: 10
+      name: "{{ identifier }}"
+      change_amount: "1"
+      lights: "{{ lights }}"
+mode: single
 ```
 
 ## Glint of Gold
