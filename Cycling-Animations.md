@@ -2,7 +2,7 @@ This is an advanced blueprint for cycling between scenes. If you have scripts se
 
 First, create the following:
 
-- At least one animation script as laid out on the [Shared Animations](/shared-animations#recommended-setup) page
+- At least one animation script as laid out on the [Shared Animations](shared-animations#recommended-setup) page
 - A stop script as shown [here](#stop-script)
 - A 'Dropdown' helper as documented [here](https://www.home-assistant.io/integrations/input_select/)
 - A 'Text' helper as documented [here](https://www.home-assistant.io/integrations/input_text/)
