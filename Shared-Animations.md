@@ -43,19 +43,17 @@ Now, you can call script.start_your_animation with fields `lights` and `identifi
 Here is a simple script for stopping all animations:
 
 ```yaml
-alias: Stop All Animations
+alias: Stop all Animated Scenes animations
+mode: single
 sequence:
   - variables:
-      animations: "{{ state_attr('sensor.activity', 'active')|list }}"
-  - alias: Repeat for each animation
-    repeat:
+      animations: "{{ state_attr('sensor.animated_scenes_activity_sensor', 'active') or [] }}"
+  - repeat:
+      for_each: "{{ animations }}"
       sequence:
-        - alias: Stop animation
-          service: animated_scenes.stop_animation
+        - action: animated_scenes.stop_animation
           data:
             name: "{{ repeat.item }}"
-      for_each: "{{ animations }}"
-mode: single
 ```
 
 # Sample Animations
